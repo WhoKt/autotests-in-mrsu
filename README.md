@@ -1,5 +1,9 @@
 # AutoTests-in-mrsu 🤖📝
 
+[![Go Report Card](https://goreportcard.com)](https://goreportcard.com)
+![GitHub Go version](https://shields.io)
+![GitHub license](https://shields.io)
+
 Скрипт на Go для автоматического прохождения онлайн-тестов на платформе `p.mrsu.ru`. 
 
 Скрипт использует библиотеку `chromedp` для запуска браузера Chrome как основной: он парсит текущий вопрос и варианты ответов, отправляет их в DeepSeek через API OpenRouter, после чего автоматически выбирает правильные варианты на странице и подсвечивает их.
